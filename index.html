@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>שירותי מערכת אקולוגית - מדריך מקיף</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&display=swap');
+        body { font-family: 'Assistant', sans-serif; }
+        .category-card { transition: all 0.3s ease; }
+        .category-card:hover { transform: translateY(-4px); box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1); }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-slate-50 to-slate-100">
+
+    <nav class="sticky top-0 z-50 bg-white/90 backdrop-blur-md shadow-sm border-b border-slate-200">
+        <div class="max-w-6xl mx-auto px-6 py-3">
+            <ul class="flex justify-center gap-4 md:gap-8 text-sm md:text-base font-semibold text-slate-600">
+                <li><a href="#provisioning" class="hover:text-emerald-600 transition-colors">אספקה</a></li>
+                <li><a href="#regulating" class="hover:text-blue-600 transition-colors">ויסות</a></li>
+                <li><a href="#cultural" class="hover:text-amber-600 transition-colors">תרבותיים</a></li>
+                <li><a href="#supporting" class="hover:text-green-600 transition-colors">תשתית</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="bg-gradient-to-l from-emerald-700 to-emerald-900 text-white py-16 shadow-lg">
+        <div class="max-w-6xl mx-auto px-6">
+            <h1 class="text-4xl md:text-5xl font-bold mb-3">שירותי מערכת אקולוגית</h1>
+            <p class="text-xl text-emerald-100">Ecosystem Services</p>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-6 py-12">
+        
+        <section class="mb-16 bg-white rounded-lg shadow-md p-8 border border-slate-200">
+            <h2 class="text-2xl font-bold text-slate-800 mb-4 border-b-2 border-emerald-600 pb-2">מבוא</h2>
+            <p class="text-lg text-slate-700 leading-relaxed">
+                שירותי מערכת אקולוגית הם התועלות שמערכות אקולוגיות מספקות לבני אדם. המושג מדגיש את התלות העמוקה של החברה האנושית בטבע מתפקד ובריא.
+            </p>
+        </section>
+
+        
+
+        <section id="provisioning" class="mb-16 scroll-mt-20">
+            <div class="category-card bg-emerald-50 border-emerald-200 rounded-lg shadow-md p-8 border-2">
+                <div class="flex items-center gap-4 mb-6">
+                    <span class="text-5xl">🌾</span>
+                    <h3 class="text-2xl font-bold text-slate-800">שירותי אספקה (Provisioning)</h3>
+                </div>
+                <p class="mb-6 text-slate-700">תפוקות חומריות מהטבע: מזון, מים, חומרי גלם ותרופות.</p>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="bg-white/80 p-4 rounded-lg">
+                        <h4 class="font-bold border-b mb-2">דוגמאות</h4>
+                        <ul class="text-sm space-y-1"><li>• מזון ודיג</li><li>• עץ לבנייה</li><li>• צמחי מרפא</li></ul>
+                    </div>
+                    <div class="bg-white/80 p-4 rounded-lg">
+                        <h4 class="font-bold border-b mb-2">בישראל</h4>
+                        <p class="text-sm">מי כנרת, דגי הים התיכון, מטעי תמרים בערבה.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="regulating" class="mb-16 scroll-mt-20">
+            <div class="category-card bg-blue-50 border-blue-200 rounded-lg shadow-md p-8 border-2">
+                <div class="flex items-center gap-4 mb-6">
+                    <span class="text-5xl">🔄</span>
+                    <h3 class="text-2xl font-bold text-slate-800">שירותי ויסות (Regulating)</h3>
+                </div>
+                <p class="mb-6 text-slate-700">בקרת תהליכים: טיהור אוויר ומים, האבקה ובקרת אקלים.</p>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="bg-white/80 p-4 rounded-lg">
+                        <h4 class="font-bold border-b mb-2">דוגמאות</h4>
+                        <ul class="text-sm space-y-1"><li>• האבקה ע"י דבורים</li><li>• מניעת שיטפונות</li><li>• ספיחת פחמן</li></ul>
+                    </div>
+                    <div class="bg-white/80 p-4 rounded-lg">
+                        <h4 class="font-bold border-b mb-2">בישראל</h4>
+                        <p class="text-sm">סינון מים באגני החולה, ויסות חום ע"י יערות הכרמל.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="cultural" class="mb-16 scroll-mt-20">
+            <div class="category-card bg-amber-50 border-amber-200 rounded-lg shadow-md p-8 border-2">
+                <div class="flex items-center gap-4 mb-6">
+                    <span class="text-5xl">🎨</span>
+                    <h3 class="text-2xl font-bold text-slate-800">שירותים תרבותיים (Cultural)</h3>
+                </div>
+                <p class="mb-6 text-slate-700">ערכים לא חומריים: פנאי, אסתטיקה, רוחניות ובריאות נפשית.</p>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="bg-white/80 p-4 rounded-lg">
+                        <h4 class="font-bold border-b mb-2">דוגמאות</h4>
+                        <ul class="text-sm space-y-1"><li>• תיירות בטבע</li><li>• השראה לאמנות</li><li>• מחקר מדעי</li></ul>
+                    </div>
+                    <div class="bg-white/80 p-4 rounded-lg">
+                        <h4 class="font-bold border-b mb-2">בישראל</h4>
+                        <p class="text-sm">שביל ישראל, מכתש רמון, שמורת עין גדי.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="supporting" class="mb-16 scroll-mt-20">
+            <div class="category-card bg-green-50 border-green-200 rounded-lg shadow-md p-8 border-2">
+                <div class="flex items-center gap-4 mb-6">
+                    <span class="text-5xl">🌱</span>
+                    <h3 class="text-2xl font-bold text-slate-800">שירותי תשתית (Supporting)</h3>
+                </div>
+                <p class="mb-6 text-slate-700">תהליכי יסוד: היווצרות קרקע, פוטוסינתזה ומחזורי הזנה.</p>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="bg-white/80 p-4 rounded-lg">
+                        <h4 class="font-bold border-b mb-2">תהליכים</h4>
+                        <ul class="text-sm space-y-1"><li>• ייצור ראשוני</li><li>• מחזור החנקן</li><li>• יצירת בתי גידול</li></ul>
+                    </div>
+                    <div class="bg-white/80 p-4 rounded-lg">
+                        <h4 class="font-bold border-b mb-2">חשיבות</h4>
+                        <p class="text-sm">אלו השירותים המאפשרים את קיומם של שלושת הסוגים האחרים.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-slate-900 text-slate-400 py-8 text-center">
+        <p>&copy; 2026 שירותי מערכת אקולוגית - דף מידע</p>
+    </footer>
+
+</body>
+</html>
